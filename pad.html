@@ -1,0 +1,794 @@
+<DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Beyond the Pad | Empowering Girls to Thrive</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Open+Sans:wght@400;500&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary-pink: #E83F8D;
+            --empowering-purple: #6A1B9A;
+            --clean-white: #FFFFFF;
+            --soft-lavender: #E1BEE7;
+            --light-gray: #f8f8f8;
+            --dark-text: #333333;
+        }
+
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+
+        body {
+            font-family: 'Open Sans', sans-serif;
+            line-height: 1.6;
+            color: var(--dark-text);
+            background-color: var(--clean-white);
+        }
+
+
+        h1, h2, h3, h4, h5, h6 {
+            font-family: 'Poppins', sans-serif;
+            font-weight: 600;
+            margin-bottom: 1rem;
+            color: var(--empowering-purple);
+        }
+
+
+        h1 {
+            font-size: 2.5rem;
+            font-weight: 700;
+        }
+
+
+        h2 {
+            font-size: 2rem;
+            margin-bottom: 1.5rem;
+        }
+
+
+        p {
+            margin-bottom: 1rem;
+        }
+
+
+        .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 2rem 0;
+        }
+
+
+        /* Header & Navigation */
+        header {
+            background-color: var(--clean-white);
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+
+        .header-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 1rem 5%;
+        }
+
+
+        .logo {
+            display: flex;
+            align-items: center;
+        }
+
+
+        .logo-icon {
+            font-size: 2rem;
+            color: var(--primary-pink);
+            margin-right: 0.5rem;
+        }
+
+
+        .logo-text {
+            font-family: 'Poppins', sans-serif;
+            font-weight: 700;
+            font-size: 1.5rem;
+            color: var(--empowering-purple);
+        }
+
+
+        .nav-links {
+            display: flex;
+            list-style: none;
+        }
+
+
+        .nav-links li {
+            margin-left: 2rem;
+        }
+
+
+        .nav-links a {
+            text-decoration: none;
+            color: var(--dark-text);
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+
+
+        .nav-links a:hover {
+            color: var(--primary-pink);
+        }
+
+
+        .nav-links .donate-btn {
+            background-color: var(--primary-pink);
+            color: var(--clean-white);
+            padding: 0.5rem 1.5rem;
+            border-radius: 30px;
+            transition: background-color 0.3s;
+        }
+
+
+        .nav-links .donate-btn:hover {
+            background-color: var(--empowering-purple);
+            color: var(--clean-white);
+        }
+
+
+        .mobile-menu {
+            display: none;
+            font-size: 1.5rem;
+            cursor: pointer;
+        }
+
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(135deg, rgba(232, 63, 141, 0.8), rgba(106, 27, 154, 0.8)), url('https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?ixlib=rb-4.0.3&auto=format&fit=crop&w=1350&q=80');
+            background-size: cover;
+            background-position: center;
+            color: var(--clean-white);
+            padding: 8rem 0;
+            text-align: center;
+        }
+
+
+        .hero h1 {
+            color: var(--clean-white);
+            font-size: 3rem;
+            margin-bottom: 1.5rem;
+            max-width: 800px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+
+        .hero p {
+            font-size: 1.2rem;
+            max-width: 700px;
+            margin: 0 auto 2rem;
+        }
+
+
+        .hero-buttons {
+            display: flex;
+            justify-content: center;
+            gap: 1.5rem;
+            margin-top: 2rem;
+        }
+
+
+        .btn {
+            display: inline-block;
+            padding: 0.8rem 2rem;
+            border-radius: 30px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: all 0.3s;
+            font-family: 'Poppins', sans-serif;
+        }
+
+
+        .btn-primary {
+            background-color: var(--primary-pink);
+            color: var(--clean-white);
+        }
+
+
+        .btn-primary:hover {
+            background-color: var(--clean-white);
+            color: var(--primary-pink);
+        }
+
+
+        .btn-secondary {
+            background-color: transparent;
+            color: var(--clean-white);
+            border: 2px solid var(--clean-white);
+        }
+
+
+        .btn-secondary:hover {
+            background-color: var(--clean-white);
+            color: var(--empowering-purple);
+        }
+
+
+        /* Pillars Section */
+        .pillars {
+            background-color: var(--light-gray);
+            padding: 5rem 0;
+        }
+
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 3rem;
+        }
+
+
+        .pillars-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+        }
+
+
+        .pillar-card {
+            background-color: var(--soft-lavender);
+            padding: 2rem;
+            border-radius: 10px;
+            text-align: center;
+            transition: transform 0.3s;
+        }
+
+
+        .pillar-card:hover {
+            transform: translateY(-10px);
+        }
+
+
+        .pillar-icon {
+            font-size: 3rem;
+            margin-bottom: 1.5rem;
+            color: var(--empowering-purple);
+        }
+
+
+        .pillar-card h3 {
+            margin-bottom: 1rem;
+            color: var(--empowering-purple);
+        }
+
+
+        /* Mission Section */
+        .mission {
+            padding: 5rem 0;
+        }
+
+
+        .mission-content {
+            display: flex;
+            align-items: center;
+            gap: 3rem;
+        }
+
+
+        .mission-text {
+            flex: 1;
+        }
+
+
+        .mission-image {
+            flex: 1;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+        }
+
+
+        .mission-image img {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+
+
+        .highlight {
+            background-color: var(--soft-lavender);
+            padding: 2rem;
+            border-radius: 10px;
+            margin: 2rem 0;
+            border-left: 5px solid var(--primary-pink);
+        }
+
+
+        /* Programs Section */
+        .programs {
+            background-color: var(--light-gray);
+            padding: 5rem 0;
+        }
+
+
+        .programs-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+        }
+
+
+        .program-card {
+            background-color: var(--clean-white);
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s;
+        }
+
+
+        .program-card:hover {
+            transform: translateY(-5px);
+        }
+
+
+        .program-icon {
+            background-color: var(--primary-pink);
+            color: var(--clean-white);
+            font-size: 2rem;
+            padding: 1.5rem;
+            text-align: center;
+        }
+
+
+        .program-content {
+            padding: 1.5rem;
+        }
+
+
+        .program-content h3 {
+            color: var(--empowering-purple);
+        }
+
+
+        /* Impact Section */
+        .impact {
+            padding: 5rem 0;
+            text-align: center;
+        }
+
+
+        .stats-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+
+
+        .stat-card {
+            padding: 2rem;
+        }
+
+
+        .stat-number {
+            font-size: 3rem;
+            font-weight: 700;
+            color: var(--primary-pink);
+            margin-bottom: 0.5rem;
+        }
+
+
+        .stat-text {
+            font-weight: 500;
+            color: var(--empowering-purple);
+        }
+
+
+        /* CTA Section */
+        .cta {
+            background: linear-gradient(135deg, var(--primary-pink), var(--empowering-purple));
+            color: var(--clean-white);
+            padding: 5rem 0;
+            text-align: center;
+        }
+
+
+        .cta h2 {
+            color: var(--clean-white);
+        }
+
+
+        .cta-buttons {
+            display: flex;
+            justify-content: center;
+            gap: 1.5rem;
+            margin-top: 2rem;
+        }
+
+
+        .btn-light {
+            background-color: var(--clean-white);
+            color: var(--primary-pink);
+        }
+
+
+        .btn-light:hover {
+            background-color: var(--soft-lavender);
+            color: var(--empowering-purple);
+        }
+
+
+        /* Footer */
+        footer {
+            background-color: var(--empowering-purple);
+            color: var(--clean-white);
+            padding: 4rem 0 2rem;
+        }
+
+
+        .footer-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+        }
+
+
+        .footer-column h3 {
+            color: var(--clean-white);
+            margin-bottom: 1.5rem;
+            font-size: 1.2rem;
+        }
+
+
+        .footer-links {
+            list-style: none;
+        }
+
+
+        .footer-links li {
+            margin-bottom: 0.8rem;
+        }
+
+
+        .footer-links a {
+            color: var(--soft-lavender);
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+
+
+        .footer-links a:hover {
+            color: var(--clean-white);
+        }
+
+
+        .social-links {
+            display: flex;
+            gap: 1rem;
+            margin-top: 1.5rem;
+        }
+
+
+        .social-links a {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 40px;
+            height: 40px;
+            background-color: rgba(255, 255, 255, 0.1);
+            border-radius: 50%;
+            color: var(--clean-white);
+            transition: background-color 0.3s;
+        }
+
+
+        .social-links a:hover {
+            background-color: var(--primary-pink);
+        }
+
+
+        .copyright {
+            text-align: center;
+            margin-top: 3rem;
+            padding-top: 1.5rem;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            font-size: 0.9rem;
+            color: var(--soft-lavender);
+        }
+
+
+        /* Responsive Design */
+        @media (max-width: 992px) {
+            .mission-content {
+                flex-direction: column;
+            }
+            
+            .mission-image {
+                order: -1;
+            }
+        }
+
+
+        @media (max-width: 768px) {
+            .nav-links {
+                display: none;
+            }
+            
+            .mobile-menu {
+                display: block;
+            }
+            
+            .hero h1 {
+                font-size: 2.2rem;
+            }
+            
+            .hero-buttons, .cta-buttons {
+                flex-direction: column;
+                align-items: center;
+            }
+            
+            .btn {
+                width: 80%;
+                text-align: center;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="header-container">
+            <div class="logo">
+                <div class="logo-icon">🌸</div>
+                <div class="logo-text">Beyond the Pad</div>
+            </div>
+            
+            <div class="mobile-menu">
+                <i class="fas fa-bars"></i>
+            </div>
+            
+            <ul class="nav-links">
+                <li><a href="#">Home</a></li>
+                <li><a href="#">About Us</a></li>
+                <li><a href="#">Programs</a></li>
+                <li><a href="#">Get Involved</a></li>
+                <li><a href="#">Stories</a></li>
+                <li><a href="#" class="donate-btn">Donate</a></li>
+            </ul>
+        </div>
+    </header>
+
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <h1>Beyond the Pad: Nurturing Her Mind, Body, and Dreams</h1>
+            <p>We empower girls with knowledge, dignity, and purpose, far beyond menstrual health. Our mission is to guide them through every season of their lives with courage, clarity, and hope.</p>
+            <div class="hero-buttons">
+                <a href="#" class="btn btn-primary">Support Our Mission</a>
+                <a href="#" class="btn btn-secondary">Learn More</a>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Pillars Section -->
+    <section class="pillars">
+        <div class="container">
+            <h2 class="section-title">We Commit to the Whole Girl</h2>
+            <div class="pillars-container">
+                <div class="pillar-card">
+                    <div class="pillar-icon">🧠</div>
+                    <h3>Her Mind</h3>
+                    <p>Equipping her with knowledge, critical thinking, and emotional intelligence to navigate life's challenges.</p>
+                </div>
+                <div class="pillar-card">
+                    <div class="pillar-icon">💖</div>
+                    <h3>Her Body</h3>
+                    <p>Promoting health, confidence, and bodily autonomy through comprehensive education and support.</p>
+                </div>
+                <div class="pillar-card">
+                    <div class="pillar-icon">🌟</div>
+                    <h3>Her Self-Worth</h3>
+                    <p>Building unshakable confidence, identity, and emotional resilience from the inside out.</p>
+                </div>
+                <div class="pillar-card">
+                    <div class="pillar-icon">🚀</div>
+                    <h3>Her Dreams</h3>
+                    <p>Providing the opportunities, mentorship, and support she needs to pursue her aspirations.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Mission Section -->
+    <section class="mission">
+        <div class="container">
+            <div class="mission-content">
+                <div class="mission-text">
+                    <h2>Our Vision & Mission</h2>
+                    <p>At Beyond the Pad, we envision a generation of girls who are confident, empowered, emotionally grounded, and equipped with the knowledge, dignity, and opportunities they need to thrive in every area of life.</p>
+                    
+                    <div class="highlight">
+                        <p>Our mission is simple: to empower girls to live with dignity, confidence and purpose by providing them with knowledge, support and opportunities that extend far beyond menstrual health.</p>
+                    </div>
+                    
+                    <p>Through education, mentorship, community engagement and consistent advocacy, we break stigmas, remove barriers and inspire girls to rise above societal expectations.</p>
+                </div>
+                <div class="mission-image">
+                    <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?ixlib=rb-4.0.3&auto=format&fit=crop&w=1350&q=80" alt="Girls participating in educational activities">
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Programs Section -->
+    <section class="programs">
+        <div class="container">
+            <h2 class="section-title">Our Programs</h2>
+            <div class="programs-container">
+                <div class="program-card">
+                    <div class="program-icon">📚</div>
+                    <div class="program-content">
+                        <h3>Education & Workshops</h3>
+                        <p>Breaking stigmas through comprehensive education on health, life skills, and financial literacy.</p>
+                        <a href="#">Learn More →</a>
+                    </div>
+                </div>
+                <div class="program-card">
+                    <div class="program-icon">🤝</div>
+                    <div class="program-content">
+                        <h3>Mentorship Program</h3>
+                        <p>Connecting girls with role models for guidance, support, and inspiration in their personal journeys.</p>
+                        <a href="#">Learn More →</a>
+                    </div>
+                </div>
+                <div class="program-card">
+                    <div class="program-icon">🌍</div>
+                    <div class="program-content">
+                        <h3>Community Engagement</h3>
+                        <p>Creating safe spaces and support networks within communities to foster collective empowerment.</p>
+                        <a href="#">Learn More →</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Impact Section -->
+    <section class="impact">
+        <div class="container">
+            <h2 class="section-title">Our Impact</h2>
+            <p>Together, we're making a difference in the lives of girls and their communities.</p>
+            
+            <div class="stats-container">
+                <div class="stat-card">
+                    <div class="stat-number">300+</div>
+                    <div class="stat-text">Girls Reached</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number">10+</div>
+                    <div class="stat-text">Mentors</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number">2+</div>
+                    <div class="stat-text">Communities Transformed</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number">2 states</div>
+                    <div class="stat-text">Program Locations</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- CTA Section -->
+    <section class="cta">
+        <div class="container">
+            <h2>Join us in shaping a generation of confident, empowered girls</h2>
+            <p>Your support makes our mission possible. Together, we can help girls step boldly into their future.</p>
+            <div class="cta-buttons">
+                <a href="#" class="btn btn-light">Donate Now</a>
+                <a href="#" class="btn btn-secondary">Volunteer</a>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-container">
+                <div class="footer-column">
+                    <h3>Beyond the Pad</h3>
+                    <p>Empowering girls to live with dignity, confidence and purpose by providing them with knowledge, support and opportunities.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="https://www.instagram.com/lifeline_insights?igsh=ZTRybjRoMjJ4YTZt"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="#">Home</a></li>
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Our Programs</a></li>
+                        <li><a href="#">Get Involved</a></li>
+                        <li><a href="#">Blog & Stories</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>Contact Us</h3>
+                    <ul class="footer-links">
+                        <li><i class="fas fa-map-marker-alt"></i> 123 Empowerment Street, City</li>
+                        <li><i class="fas fa-phone"></i> +2347088131938</li>
+                        <li><i class="fas fa-envelope"></i> beyondthepad.ng@gmail.com</li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>Newsletter</h3>
+                    <p>Subscribe to our newsletter to stay updated on our programs and impact.</p>
+                    <form>
+                        <input type="email" placeholder="Your email address" style="width: 100%; padding: 0.8rem; margin-bottom: 1rem; border-radius: 4px; border: none;">
+                        <button type="submit" class="btn btn-primary" style="width: 100%;">Subscribe</button>
+                    </form>
+                </div>
+            </div>
+            
+            <div class="copyright">
+                <p>&copy; 2023 Beyond the Pad. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+
+    <script>
+        // Mobile menu toggle
+        document.querySelector('.mobile-menu').addEventListener('click', function() {
+            document.querySelector('.nav-links').classList.toggle('active');
+        });
+        
+        // Simple animation on scroll
+        document.addEventListener('DOMContentLoaded', function() {
+            const observerOptions = {
+                threshold: 0.1
+            };
+            
+            const observer = new IntersectionObserver(function(entries) {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.style.opacity = 1;
+                        entry.target.style.transform = 'translateY(0)';
+                    }
+                });
+            }, observerOptions);
+            
+            // Observe elements for animation
+            const elementsToAnimate = document.querySelectorAll('.pillar-card, .program-card, .stat-card');
+            elementsToAnimate.forEach(el => {
+                el.style.opacity = 0;
+                el.style.transform = 'translateY(20px)';
+                el.style.transition = 'opacity 0.5s, transform 0.5s';
+                observer.observe(el);
+            });
+        });
+    </script>
+</body>
+</html>
